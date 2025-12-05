@@ -1,0 +1,50 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock paper scissors using django</title>
+    <link rel="stylesheet" href="{% static 'rps/style.css' %}">
+</head>
+<body>
+    <div class="overall-game-container">
+        <div class="game_header_container">
+            <h1 class="main_title">Rock Paper Scissors</h1>
+            <div class="wins-overall-container">
+                <div class="computer-wins-container"><h1>Computer:<br/>0</h1></div>
+                <div class="user-wins-container"><h1>Player:<br/>0</h1></div>
+            </div>
+        </div>
+
+        <div class="game_body_container">
+            <div class="computer_side_top">
+                <div class="computer_choice_div">
+                    <h1 class="actual_comp_choice">✊</h1>
+                </div>
+            </div>
+            <div class="info_status_change_section">
+                <h2 class="info_status_text">Currently draw</h2>
+            </div>
+            <div class="player_side_bottom">
+                <div class="top_side_Player_container">
+                    <div class="actual_player_choice_container">
+                        <h1 class="actual_player_choice">✊</h1>
+                    </div>
+                </div>
+                <div class="bottom_side_choose_section">
+                    <div class="rock">
+                        <h1 class="rock_text">✊</h1>
+                    </div>
+                    <div class="paper">
+                        <h1 class="paper_text">✋</h1>
+                    </div>
+                    <div class="scissors">
+                        <h1 class="scissors_text">✌️</h1>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
